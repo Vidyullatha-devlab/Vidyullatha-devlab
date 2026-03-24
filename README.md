@@ -1,5 +1,5 @@
 # Hi, I'm Vidyullatha 👋
-**Data Engineer | Spark, Databricks, Airflow, Python**
+**Data Engineer | Spark, Databricks, Python**
 
 I design and build **scalable, production-ready data pipelines** that turn raw data into actionable insights. Passionate about modern data engineering, cloud platforms, and optimizing ETL workflows for large datasets.
 
@@ -7,7 +7,7 @@ I design and build **scalable, production-ready data pipelines** that turn raw d
 
 ## 🛠️ Skills
 
-**Languages & Tools:** Python, SQL, PySpark, Scala, Bash  
+**Languages & Tools:** Python, SQL, PySpark  
 **Data Engineering:** ETL Pipelines, Delta Lake, Data Warehousing, Medallion Architecture, Data Modeling  
 **Orchestration & Automation:** Apache Spark, GitHub Actions  
 **Cloud & Platforms:** Azure, Databricks  
