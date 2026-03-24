@@ -37,7 +37,7 @@ Scalable ETL pipeline for **large e-commerce datasets**, including schema enforc
 
 ## 📫 Contact
 
-- Email: vidyullatha@example.com  
+- Email: latha.rv@yahoo.com  
 - LinkedIn: https://linkedin.com/in/vidyullatha-polavarapu
 - GitHub: https://github.com/Vidyullatha-devlab
 
